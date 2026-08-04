@@ -1,0 +1,33 @@
+# Sample Project for CPM Calculation 
+P ProjectDemo       # name of program
+
+# Tasks
+T 1 Requirement 5   # BasicTask ID: 1 name: Requirement TimeLimit: 5
+T 2 Design 3 
+T 3 Coding 7 
+T 4 Testing 4 
+T 5 Deployment 2 
+M 6 Acceptance 0    # MileStoneTask ID: 6 name: Acceptance TimeLimit: 5
+
+# Resources
+R 101 Architect 100.0 # Resource ID: 101 name: Architect cost: 100.0
+R 102 SeniorDev 80.0 
+R 103 JuniorDev 50.0 
+R 104 Tester 60.0 
+R 105 MeetingRoom 400.0 
+
+# Dependencies
+D 1 2 FS 0      # Dependency PreID: 1 SucID: 2 type: FS Lag: 0
+D 2 3 FS 2 
+D 3 4 FS -1 
+D 4 5 FS 0 
+D 3 6 FS 0 
+
+# Allocations
+A 1 101 1       # Allocation TaskID: 1 ResourceID: 101 num: 1
+A 1 105 3 
+A 2 102 2 
+A 3 102 2 
+A 3 103 1 
+A 4 104 2 
+A 5 103 1

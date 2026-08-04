@@ -1,0 +1,25 @@
+# ── 编译产物 ──
+*.exe
+*.o
+*.obj
+*.out
+main.exe
+program.exe
+test_program.exe
+
+# ── 构建/测试输出目录 ──
+build/
+
+# ── VS Code ──
+.vscode/
+*.code-workspace
+
+# ── 临时文件 ──
+*.tmp
+test_output.ppm
+exported.ppm
+
+# ── 系统文件 ──
+Thumbs.db
+Desktop.ini
+.DS_Store

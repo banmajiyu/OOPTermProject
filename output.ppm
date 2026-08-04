@@ -1,0 +1,31 @@
+P ImportedProject
+
+# Tasks
+T 1 Requirement 5
+T 2 Design 3
+T 3 Coding 7
+T 4 Testing 4
+T 5 Deployment 2
+M 6 Acceptance 0
+
+# Resources
+R 1 Architect 100
+R 2 SeniorDev 80
+R 3 JuniorDev 50
+R 4 Tester 60
+R 5 MeetingRoom 400
+
+# Dependencies
+D 2 3 FS 2
+D 3 4 FS -1
+D 4 5 FS 0
+D 3 6 FS 0
+
+# Allocations
+A 1 1 1
+A 1 5 3
+A 2 2 2
+A 3 2 2
+A 3 3 1
+A 4 4 2
+A 5 3 1
